@@ -48,6 +48,20 @@
 		"count": 9,
 		"path": "res://assets/art/tiles/atlases/landmarks_4_desert_prison.png"
 	},
+	"landmarks_5_mountain_farm": {
+		"cell_h": 92,
+		"cell_w": 104,
+		"cols": 3,
+		"count": 6,
+		"path": "res://assets/art/tiles/atlases/landmarks_5_mountain_farm.png"
+	},
+	"landmarks_6_town_services": {
+		"cell_h": 116,
+		"cell_w": 116,
+		"cols": 3,
+		"count": 6,
+		"path": "res://assets/art/tiles/atlases/landmarks_6_town_services.png"
+	},
 	"props_1_street_furniture": {
 		"cell_h": 50,
 		"cell_w": 32,

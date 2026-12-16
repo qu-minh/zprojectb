@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" format=3 uid="uid://cucoovws3nd4x"]
+[gd_resource type="TileSet" format=3 uid="uid://8p13mu8e0qyl"]
 
 [ext_resource type="Texture2D" uid="uid://g6semgn5fmap" path="res://assets/art/tiles/atlases/bushes_all_biomes.png" id="1_ygs2a"]
 [ext_resource type="Texture2D" uid="uid://bvjm3xuw5msnv" path="res://assets/art/tiles/atlases/rocks_all_biomes.png" id="2_s31ht"]

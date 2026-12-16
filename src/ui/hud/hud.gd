@@ -3,8 +3,8 @@ extends CanvasLayer
 ## Primary gameplay HUD displaying survival vitals, day/time clock, live city/district banner,
 ## toggleable [M] Tactical World Map overlay, pause overlay, and [F3] Open-World telemetry.
 
-const WORLD_WIDTH_PX: float = 240.0 * 16.0
-const WORLD_HEIGHT_PX: float = 180.0 * 16.0
+const WORLD_WIDTH_PX: float = 288.0 * 16.0
+const WORLD_HEIGHT_PX: float = 192.0 * 16.0
 
 @onready var hp_bar: ProgressBar = $MarginContainer/TopLeftVitals/HPBar
 @onready var hunger_bar: ProgressBar = $MarginContainer/TopLeftVitals/HungerBar
@@ -98,8 +98,19 @@ func _update_clock_label(day_count: int) -> void:
 
 
 func _resolve_district_name(tile: Vector2i) -> String:
-	var chunk_coord: Vector2i = ChunkMath.world_to_chunk(ChunkMath.tile_to_world_center(tile))
-	return "SECTOR (%d, %d)" % [chunk_coord.x, chunk_coord.y]
+	if tile.x < 102 and tile.y < 63:
+		return "GREENFIELD — KHU DÂN CƯ"
+	if tile.x >= 102 and tile.x < 189 and tile.y < 51:
+		return "RỪNG PHÍA BẮC"
+	if tile.x >= 189 and tile.y < 57:
+		return "BLACKWOOD — CĂN CỨ QUÂN SỰ"
+	if tile.x >= 237 and tile.y >= 57 and tile.y < 96:
+		return "PHÒNG THÍ NGHIỆM"
+	if tile.x >= 171 and tile.y >= 96:
+		return "DEAD ZONE — KHU CÔNG NGHIỆP"
+	if tile.x < 144 and tile.y >= 81:
+		return "RIVERSIDE — NÔNG TRẠI VEN SÔNG"
+	return "CENTRAL CITY — TRUNG TÂM THÀNH PHỐ"
 
 
 func _refresh_debug_overlay(pos: Vector2, tile: Vector2i) -> void:

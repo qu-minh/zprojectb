@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" format=3 uid="uid://4qdyxwmi5qc2"]
+[gd_resource type="TileSet" format=3 uid="uid://b82u0jsmg5ygt"]
 
 [ext_resource type="Texture2D" uid="uid://elnttnyhx2b1" path="res://assets/art/tiles/Background_Green_TileSet.png" id="1_40lnu"]
 [ext_resource type="Texture2D" uid="uid://bc58i07nbghrx" path="res://assets/art/tiles/Background_Dark-Green_TileSet.png" id="2_6r71k"]
@@ -1090,6 +1090,14 @@ texture = ExtResource("4_fww2g")
 3:5/0 = 0
 4:5/0 = 0
 5:5/0 = 0
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:5/0 = 0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [resource]
 physics_layer_0/collision_layer = 1

@@ -92,11 +92,13 @@ func _pack_all_atlases() -> void:
 		"res://assets/art/objects/PixelCityPack/desert_prison/freight_locomotive.png",
 	], 4)
 
-	# --- 8_LandmarksLayer groups (36 PixelCityPack hero structures!) ---
+	# --- 8_LandmarksLayer groups (PixelCityPack hero structures!) ---
 	_pack_group(meta, "landmarks_1_city_port", _find_pngs("res://assets/art/objects/PixelCityPack/city_port", ""), 5)
 	_pack_group(meta, "landmarks_2_industrial_volcano", _find_pngs("res://assets/art/objects/PixelCityPack/industrial_volcano", ""), 5)
 	_pack_group(meta, "landmarks_3_arctic", _find_pngs("res://assets/art/objects/PixelCityPack/arctic", ""), 5)
 	_pack_group(meta, "landmarks_4_desert_prison", _find_pngs("res://assets/art/objects/PixelCityPack/desert_prison", ""), 5)
+	_pack_group(meta, "landmarks_5_mountain_farm", _find_pngs("res://assets/art/objects/PixelCityPack/mountain_farm", ""), 3)
+	_pack_group(meta, "landmarks_6_town_services", _find_pngs("res://assets/art/objects/PixelCityPack/town_services", ""), 3)
 
 	var f: FileAccess = FileAccess.open(MANIFEST_PATH, FileAccess.WRITE)
 	f.store_string(JSON.stringify(meta, "\t"))
@@ -242,6 +244,8 @@ func _build_all_tilesets() -> void:
 		["2_Industrial_Volcano", "landmarks_2_industrial_volcano"],
 		["3_Arctic_Frontier", "landmarks_3_arctic"],
 		["4_Desert_Prison", "landmarks_4_desert_prison"],
+		["5_Mountain_And_Farmstead", "landmarks_5_mountain_farm"],
+		["6_Town_Services", "landmarks_6_town_services"],
 	], true, "building")
 
 	print("[BUILD PALETTES] Built all 8 specialized map TileSets in %s." % PALETTE_DIR)
@@ -258,6 +262,7 @@ func _build_terrain_tileset() -> void:
 		Vector2i(4, 1), Vector2i(5, 1), Vector2i(3, 2), Vector2i(4, 2),
 		Vector2i(2, 3), Vector2i(3, 3), Vector2i(10, 4), Vector2i(15, 4),
 		Vector2i(0, 5), Vector2i(1, 5), Vector2i(2, 5),
+		Vector2i(6, 5), Vector2i(7, 5), Vector2i(10, 5),
 	]
 	_add_grid16_source(ts, 0, "1_Grass_Green", "res://assets/art/tiles/Background_Green_TileSet.png", false, [])
 	_add_grid16_source(ts, 1, "2_Forest_DarkGreen", "res://assets/art/tiles/Background_Dark-Green_TileSet.png", false, [])

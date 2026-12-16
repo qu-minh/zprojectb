@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" format=3 uid="uid://be4w8rxdn5fdm"]
+[gd_resource type="TileSet" format=3 uid="uid://ymxp5s63aug4"]
 
 [ext_resource type="Texture2D" uid="uid://dtjoys6w2task" path="res://assets/art/tiles/custom_biomes_tileset.png" id="1_ayo4a"]
 [ext_resource type="Texture2D" uid="uid://be6hh7lbcvel3" path="res://assets/art/tiles/Garbage_TileSet.png" id="2_7ddpg"]
@@ -56,6 +56,11 @@ texture = ExtResource("1_ayo4a")
 3:5/0 = 0
 4:5/0 = 0
 5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_10uow"]
 resource_name = "2_Garbage_Debris"

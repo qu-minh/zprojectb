@@ -65,7 +65,7 @@ theme_override_colors/font_color = Color(0.95, 0.92, 0.72, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 8
-text = "QUARANTINE SUBURBS (SAFE ZONE)"
+text = "GREENFIELD — KHU DÂN CƯ"
 horizontal_alignment = 1
 
 [node name="TopRightClock" type="VBoxContainer" parent="MarginContainer"]
@@ -123,11 +123,11 @@ theme_override_constants/separation = 4
 layout_mode = 2
 theme_override_colors/font_color = Color(0.95, 0.9, 0.65, 1)
 theme_override_font_sizes/font_size = 9
-text = "TACTICAL WORLD MAP — [M] TO CLOSE"
+text = "BẢN ĐỒ THẾ GIỚI — NHẤN [M] ĐỂ ĐÓNG"
 horizontal_alignment = 1
 
 [node name="MapImageHolder" type="Control" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox"]
-custom_minimum_size = Vector2(240, 180)
+custom_minimum_size = Vector2(240, 160)
 layout_mode = 2
 
 [node name="MapTextureRect" type="TextureRect" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
@@ -140,83 +140,89 @@ grow_vertical = 2
 texture = ExtResource("2_minimap")
 stretch_mode = 5
 
-[node name="LblArctic" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+[node name="LblGreenfield" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
-offset_left = 14.0
-offset_top = 6.0
-theme_override_colors/font_color = Color(0.1, 0.16, 0.25, 1)
+offset_left = 26.0
+offset_top = 12.0
+theme_override_colors/font_color = Color(0.95, 1, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 6
-text = "ARCTIC"
+text = "GREENFIELD"
 
-[node name="LblVolcano" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
-layout_mode = 0
-offset_left = 86.0
-offset_top = 8.0
-theme_override_colors/font_color = Color(1, 0.68, 0.35, 1)
-theme_override_font_sizes/font_size = 6
-text = "VOLCANO"
-
-[node name="LblNuclear" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
-layout_mode = 0
-offset_left = 156.0
-offset_top = 6.0
-theme_override_colors/font_color = Color(0.95, 0.95, 0.7, 1)
-theme_override_font_sizes/font_size = 6
-text = "NUCLEAR / FACTORY"
-
-[node name="LblBay" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
-layout_mode = 0
-offset_left = 24.0
-offset_top = 66.0
-theme_override_colors/font_color = Color(0.9, 0.96, 1, 1)
-theme_override_font_sizes/font_size = 6
-text = "BROKEN BAY"
-
-[node name="LblDowntown" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+[node name="LblNorthForest" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
 offset_left = 96.0
-offset_top = 74.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
+offset_top = 6.0
+theme_override_colors/font_color = Color(0.75, 0.96, 0.75, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 6
-text = "DOWNTOWN"
+text = "RỪNG PHÍA BẮC"
 
-[node name="LblSuburbs" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+[node name="LblBlackwood" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
-offset_left = 172.0
-offset_top = 68.0
-theme_override_colors/font_color = Color(0.85, 1, 0.8, 1)
+offset_left = 166.0
+offset_top = 16.0
+theme_override_colors/font_color = Color(1, 0.88, 0.65, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 6
-text = "SAFE SUBURBS"
+text = "BLACKWOOD"
 
-[node name="LblAirport" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+[node name="LblCentralCity" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 58.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 6
+text = "CENTRAL CITY"
+
+[node name="LblLab" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+layout_mode = 0
+offset_left = 186.0
+offset_top = 58.0
+theme_override_colors/font_color = Color(0.78, 0.92, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 6
+text = "PHÒNG LAB"
+
+[node name="LblRiverside" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
 offset_left = 20.0
-offset_top = 154.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
+offset_top = 98.0
+theme_override_colors/font_color = Color(0.88, 1, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 6
-text = "AIRPORT"
+text = "RIVERSIDE"
 
-[node name="LblDesert" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
+[node name="LblDeadZone" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
-offset_left = 184.0
-offset_top = 148.0
-theme_override_colors/font_color = Color(1, 0.92, 0.72, 1)
+offset_left = 162.0
+offset_top = 114.0
+theme_override_colors/font_color = Color(1, 0.65, 0.55, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
 theme_override_font_sizes/font_size = 6
-text = "PRISON FORT"
+text = "DEAD ZONE"
 
 [node name="PlayerDot" type="ColorRect" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox/MapImageHolder"]
 layout_mode = 0
-offset_left = 178.0
-offset_top = 88.0
-offset_right = 183.0
-offset_bottom = 93.0
+offset_left = 64.0
+offset_top = 38.0
+offset_right = 69.0
+offset_bottom = 43.0
 color = Color(0.2, 1, 0.35, 1)
 
 [node name="Legend" type="Label" parent="WorldMapOverlay/CenterContainer/MapFrame/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.75, 0.82, 0.78, 1)
 theme_override_font_sizes/font_size = 6
-text = "Green Dot = You | 240x180 Tiles (6 Interconnected Cities/Biomes)"
+text = "Chấm xanh = Vị trí của bạn | 288x192 Tiles (7 Khu vực Sinh tồn)"
 horizontal_alignment = 1
 
 [node name="PauseOverlay" type="ColorRect" parent="."]

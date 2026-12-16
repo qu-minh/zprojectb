@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" format=3 uid="uid://b6as6aesbgaxi"]
+[gd_resource type="TileSet" format=3 uid="uid://b4ej3j25v0k2f"]
 
 [ext_resource type="Texture2D" uid="uid://befqjr3w6mk7u" path="res://assets/art/tiles/atlases/vehicles_1_normal.png" id="1_hkr0p"]
 [ext_resource type="Texture2D" uid="uid://cclaxxrn8rpjp" path="res://assets/art/tiles/atlases/vehicles_2_rust.png" id="2_630jt"]

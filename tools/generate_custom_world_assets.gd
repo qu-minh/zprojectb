@@ -76,13 +76,23 @@ func _generate_custom_biomes_tileset() -> void:
 	_draw_stadium_turf(img, 14, 4, Color(0.28, 0.56, 0.29), "line_v")
 	_draw_stadium_stands(img, 15, 4)
 
-	# Row 5: Quarantine Concrete Walls & Suburbs
+	# Row 5: Quarantine Concrete Walls, Suburbs & Rural Mountain/Farm Tiles
 	_draw_quarantine_wall(img, 0, 5, "h")
 	_draw_quarantine_wall(img, 1, 5, "v")
 	_draw_quarantine_wall(img, 2, 5, "corner")
 	_draw_concrete_slab(img, 3, 5, Color(0.45, 0.46, 0.47), Color(0.33, 0.34, 0.36))
 	_draw_concrete_slab(img, 4, 5, Color(0.68, 0.67, 0.65), Color(0.54, 0.53, 0.52))
 	_draw_speckled_ground(img, 5, 5, Color(0.38, 0.56, 0.34), Color(0.32, 0.49, 0.29), Color(0.46, 0.64, 0.40), 501)
+	# (6,5) Mossy rocky mountain cliff face (impassable)
+	_draw_rock_cliff(img, 6, 5, Color(0.46, 0.41, 0.37), Color(0.30, 0.26, 0.25), Color(0.35, 0.52, 0.30))
+	# (7,5) High mossy mountain plateau rock (impassable)
+	_draw_rock_cliff(img, 7, 5, Color(0.55, 0.50, 0.45), Color(0.36, 0.32, 0.30), Color(0.42, 0.58, 0.34))
+	# (8,5) Tilled farm crop rows with green sprouts (walkable)
+	_draw_crop_row_tile(img, 8, 5)
+	# (9,5) Winding rustic dirt path (walkable)
+	_draw_speckled_ground(img, 9, 5, Color(0.71, 0.58, 0.41), Color(0.58, 0.45, 0.31), Color(0.79, 0.67, 0.49), 509)
+	# (10,5) Mountain river water (impassable)
+	_draw_water_tile(img, 10, 5, Color(0.20, 0.50, 0.62), Color(0.28, 0.60, 0.72), Color(0.72, 0.88, 0.92))
 
 	img.save_png("res://assets/art/tiles/custom_biomes_tileset.png")
 
@@ -298,6 +308,18 @@ func _draw_stadium_stands(img: Image, cx: int, cy: int) -> void:
 	var oy: int = cy * 16
 	for y: int in [2, 6, 10, 14]:
 		img.fill_rect(Rect2i(ox, oy + y, 16, 2), Color(0.72, 0.26, 0.24) if y % 4 == 2 else Color(0.40, 0.42, 0.46))
+
+
+func _draw_crop_row_tile(img: Image, cx: int, cy: int) -> void:
+	_fill_tile(img, cx, cy, Color(0.44, 0.31, 0.21))
+	var ox: int = cx * 16
+	var oy: int = cy * 16
+	for y: int in [2, 6, 10, 14]:
+		img.fill_rect(Rect2i(ox, oy + y, 16, 2), Color(0.32, 0.22, 0.14))
+	for y: int in [1, 5, 9, 13]:
+		for x: int in [2, 6, 10, 14]:
+			img.fill_rect(Rect2i(ox + x, oy + y, 2, 2), Color(0.34, 0.60, 0.28))
+			img.set_pixel(ox + x, oy + y, Color(0.48, 0.74, 0.36))
 
 
 func _draw_quarantine_wall(img: Image, cx: int, cy: int, mode: String) -> void:

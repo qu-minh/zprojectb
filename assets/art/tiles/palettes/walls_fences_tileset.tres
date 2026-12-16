@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" format=3 uid="uid://dflym8nyn7ct6"]
+[gd_resource type="TileSet" format=3 uid="uid://c7bl2gowarpd1"]
 
 [ext_resource type="Texture2D" uid="uid://c5buahycvk1bm" path="res://assets/art/tiles/Brick-Wall_TileSet.png" id="1_fdbdg"]
 [ext_resource type="Texture2D" uid="uid://cdgq6hu2qnew0" path="res://assets/art/tiles/Iron-Fence_TileSet.png" id="2_rofke"]
@@ -1341,6 +1341,11 @@ texture = ExtResource("9_hrljb")
 3:5/0 = 0
 4:5/0 = 0
 5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ht3k1"]
 resource_name = "10_Buildable_Wood_Reinforced"
