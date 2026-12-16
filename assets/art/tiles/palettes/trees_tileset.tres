@@ -1,0 +1,235 @@
+[gd_resource type="TileSet" format=3 uid="uid://kbeajpvvvoeb"]
+
+[ext_resource type="Texture2D" uid="uid://cj6vbm8ddbsly" path="res://assets/art/tiles/atlases/trees_1_green.png" id="1_i57us"]
+[ext_resource type="Texture2D" uid="uid://dccb8v8b5qicl" path="res://assets/art/tiles/atlases/trees_2_dark_green.png" id="2_imeob"]
+[ext_resource type="Texture2D" uid="uid://4qmh62j6hwpx" path="res://assets/art/tiles/atlases/trees_3_bleak_yellow.png" id="3_qlu0o"]
+[ext_resource type="Texture2D" uid="uid://bfuktpac3m0wr" path="res://assets/art/tiles/atlases/trees_4_autumn_orange.png" id="4_xmlrw"]
+[ext_resource type="Texture2D" uid="uid://gbyy64ejquvl" path="res://assets/art/tiles/atlases/trees_5_autumn_red.png" id="5_hsson"]
+[ext_resource type="Texture2D" uid="uid://c3br23akjabv4" path="res://assets/art/tiles/atlases/trees_6_autumn_yellow.png" id="6_qh28c"]
+[ext_resource type="Texture2D" uid="uid://vj3mdsgsxf4y" path="res://assets/art/tiles/atlases/trees_7_special_biomes.png" id="7_aqta3"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n5rei"]
+resource_name = "1_Trees_Green"
+texture = ExtResource("1_i57us")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 20)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_spcs6"]
+resource_name = "2_Trees_DarkGreen"
+texture = ExtResource("2_imeob")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 20)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q0t03"]
+resource_name = "3_Trees_BleakYellow"
+texture = ExtResource("3_qlu0o")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 20)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v6h21"]
+resource_name = "4_Trees_Orange"
+texture = ExtResource("4_xmlrw")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oxt4w"]
+resource_name = "5_Trees_Red"
+texture = ExtResource("5_hsson")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7spj2"]
+resource_name = "6_Trees_Yellow"
+texture = ExtResource("6_qh28c")
+texture_region_size = Vector2i(40, 52)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 20)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 20)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 20)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 20)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 20)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 20)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 20)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 20)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 20)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3i6w1"]
+resource_name = "7_Trees_Snow_Palm_Dead"
+texture = ExtResource("7_aqta3")
+texture_region_size = Vector2i(76, 76)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 32)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 32)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 32)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 4, -6, 4)
+
+[resource]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_n5rei")
+sources/1 = SubResource("TileSetAtlasSource_spcs6")
+sources/2 = SubResource("TileSetAtlasSource_q0t03")
+sources/3 = SubResource("TileSetAtlasSource_v6h21")
+sources/4 = SubResource("TileSetAtlasSource_oxt4w")
+sources/5 = SubResource("TileSetAtlasSource_7spj2")
+sources/6 = SubResource("TileSetAtlasSource_3i6w1")

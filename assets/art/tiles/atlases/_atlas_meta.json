@@ -1,0 +1,170 @@
+{
+	"bushes_all_biomes": {
+		"cell_h": 16,
+		"cell_w": 28,
+		"cols": 6,
+		"count": 12,
+		"path": "res://assets/art/tiles/atlases/bushes_all_biomes.png"
+	},
+	"ground_flowers_mushrooms": {
+		"cell_h": 32,
+		"cell_w": 30,
+		"cols": 10,
+		"count": 33,
+		"path": "res://assets/art/tiles/atlases/ground_flowers_mushrooms.png"
+	},
+	"ground_grass_tufts": {
+		"cell_h": 16,
+		"cell_w": 16,
+		"cols": 8,
+		"count": 15,
+		"path": "res://assets/art/tiles/atlases/ground_grass_tufts.png"
+	},
+	"landmarks_1_city_port": {
+		"cell_h": 120,
+		"cell_w": 144,
+		"cols": 5,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/landmarks_1_city_port.png"
+	},
+	"landmarks_2_industrial_volcano": {
+		"cell_h": 114,
+		"cell_w": 136,
+		"cols": 5,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/landmarks_2_industrial_volcano.png"
+	},
+	"landmarks_3_arctic": {
+		"cell_h": 128,
+		"cell_w": 118,
+		"cols": 5,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/landmarks_3_arctic.png"
+	},
+	"landmarks_4_desert_prison": {
+		"cell_h": 128,
+		"cell_w": 128,
+		"cols": 5,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/landmarks_4_desert_prison.png"
+	},
+	"props_1_street_furniture": {
+		"cell_h": 50,
+		"cell_w": 32,
+		"cols": 10,
+		"count": 85,
+		"path": "res://assets/art/tiles/atlases/props_1_street_furniture.png"
+	},
+	"props_2_containers": {
+		"cell_h": 46,
+		"cell_w": 42,
+		"cols": 6,
+		"count": 24,
+		"path": "res://assets/art/tiles/atlases/props_2_containers.png"
+	},
+	"props_3_building_details": {
+		"cell_h": 32,
+		"cell_w": 96,
+		"cols": 8,
+		"count": 48,
+		"path": "res://assets/art/tiles/atlases/props_3_building_details.png"
+	},
+	"props_4_windows": {
+		"cell_h": 16,
+		"cell_w": 16,
+		"cols": 7,
+		"count": 21,
+		"path": "res://assets/art/tiles/atlases/props_4_windows.png"
+	},
+	"rocks_all_biomes": {
+		"cell_h": 16,
+		"cell_w": 16,
+		"cols": 8,
+		"count": 10,
+		"path": "res://assets/art/tiles/atlases/rocks_all_biomes.png"
+	},
+	"trees_1_green": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 10,
+		"path": "res://assets/art/tiles/atlases/trees_1_green.png"
+	},
+	"trees_2_dark_green": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 10,
+		"path": "res://assets/art/tiles/atlases/trees_2_dark_green.png"
+	},
+	"trees_3_bleak_yellow": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 10,
+		"path": "res://assets/art/tiles/atlases/trees_3_bleak_yellow.png"
+	},
+	"trees_4_autumn_orange": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/trees_4_autumn_orange.png"
+	},
+	"trees_5_autumn_red": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/trees_5_autumn_red.png"
+	},
+	"trees_6_autumn_yellow": {
+		"cell_h": 52,
+		"cell_w": 40,
+		"cols": 6,
+		"count": 9,
+		"path": "res://assets/art/tiles/atlases/trees_6_autumn_yellow.png"
+	},
+	"trees_7_special_biomes": {
+		"cell_h": 76,
+		"cell_w": 76,
+		"cols": 3,
+		"count": 3,
+		"path": "res://assets/art/tiles/atlases/trees_7_special_biomes.png"
+	},
+	"vehicles_1_normal": {
+		"cell_h": 58,
+		"cell_w": 62,
+		"cols": 8,
+		"count": 50,
+		"path": "res://assets/art/tiles/atlases/vehicles_1_normal.png"
+	},
+	"vehicles_2_rust": {
+		"cell_h": 58,
+		"cell_w": 62,
+		"cols": 8,
+		"count": 40,
+		"path": "res://assets/art/tiles/atlases/vehicles_2_rust.png"
+	},
+	"vehicles_3_overgrown": {
+		"cell_h": 60,
+		"cell_w": 64,
+		"cols": 10,
+		"count": 156,
+		"path": "res://assets/art/tiles/atlases/vehicles_3_overgrown.png"
+	},
+	"vehicles_4_military_train": {
+		"cell_h": 82,
+		"cell_w": 108,
+		"cols": 2,
+		"count": 2,
+		"path": "res://assets/art/tiles/atlases/vehicles_4_military_train.png"
+	},
+	"walls_buildable_wood_reinforced": {
+		"cell_h": 24,
+		"cell_w": 16,
+		"cols": 8,
+		"count": 20,
+		"path": "res://assets/art/tiles/atlases/walls_buildable_wood_reinforced.png"
+	}
+}

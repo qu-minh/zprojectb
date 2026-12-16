@@ -1,0 +1,142 @@
+[gd_resource type="TileSet" format=3 uid="uid://bq06wt2pbh50j"]
+
+[ext_resource type="Texture2D" uid="uid://d2d8xyi2j5y5a" path="res://assets/art/tiles/atlases/landmarks_1_city_port.png" id="1_vwh56"]
+[ext_resource type="Texture2D" uid="uid://cxv0kdfbmgp2" path="res://assets/art/tiles/atlases/landmarks_2_industrial_volcano.png" id="2_fjywt"]
+[ext_resource type="Texture2D" uid="uid://ds6lf0r2s8sf4" path="res://assets/art/tiles/atlases/landmarks_3_arctic.png" id="3_arwm1"]
+[ext_resource type="Texture2D" uid="uid://b2lvbscap02pg" path="res://assets/art/tiles/atlases/landmarks_4_desert_prison.png" id="4_imyko"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5bwjm"]
+resource_name = "1_City_Port_Airport"
+texture = ExtResource("1_vwh56")
+texture_region_size = Vector2i(144, 120)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 54)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 54)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 54)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 54)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 54)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 54)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 54)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 54)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 54)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -26.4, 48, -26.4, 48, 26.4, -48, 26.4)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qr8a4"]
+resource_name = "2_Industrial_Volcano"
+texture = ExtResource("2_fjywt")
+texture_region_size = Vector2i(136, 114)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 51)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 51)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 51)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 51)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 51)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 51)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 51)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 51)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 51)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-48, -25.08, 48, -25.08, 48, 25.08, -48, 25.08)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nfk8x"]
+resource_name = "3_Arctic_Frontier"
+texture = ExtResource("3_arwm1")
+texture_region_size = Vector2i(118, 128)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 58)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 58)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 58)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 58)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 58)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 58)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 58)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 58)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 58)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-42.48, -28.16, 42.48, -28.16, 42.48, 28.16, -42.48, 28.16)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mldur"]
+resource_name = "4_Desert_Prison"
+texture = ExtResource("4_imyko")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 58)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 58)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 58)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 58)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 58)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 58)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 58)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 58)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 58)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-46.08, -28.16, 46.08, -28.16, 46.08, 28.16, -46.08, 28.16)
+
+[resource]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_5bwjm")
+sources/1 = SubResource("TileSetAtlasSource_qr8a4")
+sources/2 = SubResource("TileSetAtlasSource_nfk8x")
+sources/3 = SubResource("TileSetAtlasSource_mldur")

@@ -1,0 +1,28 @@
+# Normalize text line endings for cross-platform collaboration
+* text=auto eol=lf
+
+# Godot text files
+*.gd text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.gdshader text eol=lf
+*.cfg text eol=lf
+*.import text eol=lf
+*.uid text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+
+# Binary assets (ready for Git LFS when needed: uncomment filter=lfs lines if using git-lfs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.svg text eol=lf
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.ttf binary
+*.otf binary
+*.woff2 binary

@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "skills": {
+    "create-game-assets": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/disciplines/create-game-assets/SKILL.md",
+      "computedHash": "f5b2ddfa25137ef9e2b562608236e30ed0d9114713c52190a1329abf289cbeeb"
+    },
+    "game-ui-ux": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/disciplines/game-ui-ux/SKILL.md",
+      "computedHash": "425a0b62796cf860e31e0880c9ea00c4be69285f1f688b482f4575a82a527a34"
+    },
+    "game-visuals": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/disciplines/game-visuals/SKILL.md",
+      "computedHash": "8b30915893307ba77f20d63384be92cf64dcd76db7cfb8272d4a8b151bc45006"
+    },
+    "godot-2d-movement": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-2d-movement/SKILL.md",
+      "computedHash": "b7e63017bbd77c8f585890d7f5d5d7e452297232f9d8603377ff4dc539e6ab92"
+    },
+    "godot-3d-essentials": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-3d-essentials/SKILL.md",
+      "computedHash": "2d9ca017483c2ef147af31b3c0485e51e6053571333140eba7bf7df183748283"
+    },
+    "godot-animation": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-animation/SKILL.md",
+      "computedHash": "a57f0d939ed923c49b1118c53aed553ba1f8c0e0fd17ac374c321a4152f271c7"
+    },
+    "godot-audio": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-audio/SKILL.md",
+      "computedHash": "49ebed47054bce81296132c1f3fdea0ec580b6e933f0493441fdcdc54b72f234"
+    },
+    "godot-csharp": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-csharp/SKILL.md",
+      "computedHash": "f5bef4a504b401229beaf3246b768ce58449a9373b1e69464e5b30293cc7b208"
+    },
+    "godot-export": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-export/SKILL.md",
+      "computedHash": "fc1ebdc8befbee4300dee92971ccf66e93966a4b332270ff9152f29e15defa50"
+    },
+    "godot-gdscript": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-gdscript/SKILL.md",
+      "computedHash": "065dae0aa5c3132ebefd8bd86900a58d65721ef7a0a4310cfa5eb2eba160d6f5"
+    },
+    "godot-gdscript-headless-testing": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-gdscript-headless-testing/SKILL.md",
+      "computedHash": "3c44dc0a9782af05ab36b1541a97e16bbeb2e48c7291e7c03e48df377a3a8c41"
+    },
+    "godot-multiplayer": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-multiplayer/SKILL.md",
+      "computedHash": "ba8ef8b922ac94090daf6e0db07c6be4f63c610e074f22d41097d3846af99cc7"
+    },
+    "godot-nodes-scenes": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-nodes-scenes/SKILL.md",
+      "computedHash": "8625ab8bdfea575b671b72e443f5be952703bfb5bcfdcc73b881cc9635ce1690"
+    },
+    "godot-physics": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-physics/SKILL.md",
+      "computedHash": "2cac72331db11dc96eb400754a8ac6c88ed967912d94299fd041d13f7b6e1328"
+    },
+    "godot-resources": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-resources/SKILL.md",
+      "computedHash": "e1083f8af8bac60e0a55c14ac71ab3d30bfdac8cd2713aa8b74f8f0db10cf672"
+    },
+    "godot-shaders": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-shaders/SKILL.md",
+      "computedHash": "77399d8451a28695dae229b1e5cbbec6dd670745af8c3f12da63cb20b8bc7d06"
+    },
+    "godot-signals-groups": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-signals-groups/SKILL.md",
+      "computedHash": "84d140382cda2824dc1416b43bd17b5d3e9cf033555aeade50c0f5f9b56b4b18"
+    },
+    "godot-tilemap": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-tilemap/SKILL.md",
+      "computedHash": "42119ef60afcf5c3b7a15dc05c2c14d6d2aaf7ee7ff4d3404530fce2662fc0d7"
+    },
+    "godot-ui-control": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/godot/godot-ui-control/SKILL.md",
+      "computedHash": "b864a610d66f301f59ddd28c601bfcd5a961f6c02293652cf0470064b0b26fd5"
+    },
+    "performance-optimization": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/disciplines/performance-optimization/SKILL.md",
+      "computedHash": "12d4626c976416f32f69987008257f93f95680d4389a0be4198592d63fadbbfa"
+    },
+    "physics-tuning": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/disciplines/physics-tuning/SKILL.md",
+      "computedHash": "9d3d130a1c95a753893d98b3c2efa609b131d00ee00cf26dc435cb297e3d700e"
+    },
+    "survival-crafting": {
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/genres/survival-crafting/SKILL.md",
+      "computedHash": "6ad7847182da0cab18794cf1a2d361b311f9a90921fc233483ccdef225b2c681"
+    }
+  }
+}

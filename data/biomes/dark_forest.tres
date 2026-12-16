@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BiomeData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/resources/biome_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/tiles/Background_Dark-Green_TileSet.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"dark_forest"
+display_name = "Dead Pine Forest"
+biome_type = 1
+ground_base_color = Color(0.165, 0.271, 0.204, 1)
+ground_accent_color = Color(0.125, 0.212, 0.161, 1)
+tileset_texture = ExtResource("2_tex")
+prop_density = 0.14
+zombie_density = 0.45

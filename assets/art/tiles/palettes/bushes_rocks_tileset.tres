@@ -1,0 +1,85 @@
+[gd_resource type="TileSet" format=3 uid="uid://cucoovws3nd4x"]
+
+[ext_resource type="Texture2D" uid="uid://g6semgn5fmap" path="res://assets/art/tiles/atlases/bushes_all_biomes.png" id="1_ygs2a"]
+[ext_resource type="Texture2D" uid="uid://bvjm3xuw5msnv" path="res://assets/art/tiles/atlases/rocks_all_biomes.png" id="2_s31ht"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d7kb0"]
+resource_name = "1_Bushes_AllBiomes"
+texture = ExtResource("1_ygs2a")
+texture_region_size = Vector2i(28, 16)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 2)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 2)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 2)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 2)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 2)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 2)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 2)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 2)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+2:1/0 = 0
+2:1/0/texture_origin = Vector2i(0, 2)
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+3:1/0 = 0
+3:1/0/texture_origin = Vector2i(0, 2)
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+4:1/0 = 0
+4:1/0/texture_origin = Vector2i(0, 2)
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+5:1/0 = 0
+5:1/0/texture_origin = Vector2i(0, 2)
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.8, -5, 9.8, -5, 9.8, 5, -9.8, 5)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l255g"]
+resource_name = "2_Rocks_AllBiomes"
+texture = ExtResource("2_s31ht")
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 2)
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, 2)
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(0, 2)
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+3:0/0 = 0
+3:0/0/texture_origin = Vector2i(0, 2)
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, 2)
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, 2)
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+6:0/0 = 0
+6:0/0/texture_origin = Vector2i(0, 2)
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+7:0/0 = 0
+7:0/0/texture_origin = Vector2i(0, 2)
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+0:1/0 = 0
+0:1/0/texture_origin = Vector2i(0, 2)
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+1:1/0 = 0
+1:1/0/texture_origin = Vector2i(0, 2)
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -5, 6, -5, 6, 5, -6, 5)
+
+[resource]
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_d7kb0")
+sources/1 = SubResource("TileSetAtlasSource_l255g")

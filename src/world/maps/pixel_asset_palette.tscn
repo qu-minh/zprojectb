@@ -1,0 +1,948 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/skyscraper_overgrown.png" id="1_w6q2q"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/apartment_ruined.png" id="2_jx2ub"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/suburban_house_red.png" id="3_2obs0"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/suburban_house_blue.png" id="4_r6qrw"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/city_stadium.png" id="5_n5oec"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/port_gantry_crane.png" id="6_mwr3p"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/cargo_ship.png" id="7_mibi4"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/passenger_airplane.png" id="8_xt67h"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/city_port/coastal_lighthouse.png" id="9_bfk10"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/nuclear_cooling_tower.png" id="10_ee58f"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/industrial_factory.png" id="11_kn5cu"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/fuel_silo_tanks.png" id="12_fk7kn"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/power_pylon.png" id="13_1sh5a"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/radio_tower.png" id="14_2u81k"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/volcano_active.png" id="15_x17kh"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/military_watchtower.png" id="16_541dw"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/military_tent.png" id="17_8vfpb"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/industrial_volcano/charred_dead_tree.png" id="18_ihnvu"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/arctic_hangar.png" id="19_qs6u5"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/arctic_radar_dome.png" id="20_80xr7"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/arctic_oil_rig.png" id="21_576n1"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/snow_log_cabin.png" id="22_d8xbf"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/snow_pine_tree.png" id="23_2yfyl"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/snow_mountain_peak.png" id="24_3d47p"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/sea_ice_floe.png" id="25_58mrn"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/arctic_humvee.png" id="26_rhwlv"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/arctic/survivor_campfire.png" id="27_fxcs7"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/desert_prison_hq.png" id="28_dcr2w"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/fortress_watchtower.png" id="29_kcist"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/oil_pumpjack.png" id="30_vi03c"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/desert_oil_refinery.png" id="31_buqmx"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/crashed_airplane_wreck.png" id="32_c7w1d"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/solar_panel_array.png" id="33_wco7v"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/oasis_palm_cluster.png" id="34_ol5w7"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/desert_sandstone_ruins.png" id="35_aq0ws"]
+[ext_resource type="Texture2D" path="res://assets/art/objects/PixelCityPack/desert_prison/freight_locomotive.png" id="36_i6e7m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iktpy"]
+size = Vector2(49.68, 50.4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iu4h3"]
+size = Vector2(56.88, 43.68)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vi41c"]
+size = Vector2(60.48, 29.82)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a28q1"]
+size = Vector2(60.48, 33.18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x30ab"]
+size = Vector2(103.68, 44.94)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4nhg0"]
+size = Vector2(80.64, 41.16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b8tpn"]
+size = Vector2(97.92, 40.74)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_784uo"]
+size = Vector2(86.4, 36.12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x03oe"]
+size = Vector2(25.2, 40.32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lh7ix"]
+size = Vector2(48.24, 47.04)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1fyn0"]
+size = Vector2(86.4, 47.88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h0684"]
+size = Vector2(69.12, 40.32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m5fjk"]
+size = Vector2(28.08, 40.32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ud0ll"]
+size = Vector2(25.92, 40.32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ejkv0"]
+size = Vector2(97.92, 37.8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2h55k"]
+size = Vector2(34.56, 36.96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5puus"]
+size = Vector2(54.72, 21.84)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s8tjl"]
+size = Vector2(33.84, 26.88)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2dja6"]
+size = Vector2(74.88, 34.44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0guyj"]
+size = Vector2(44.64, 36.96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnl4e"]
+size = Vector2(84.24, 53.76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_01i7v"]
+size = Vector2(60.48, 32.34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y1v28"]
+size = Vector2(30.96, 31.92)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bx67y"]
+size = Vector2(74.88, 34.44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3gnqu"]
+size = Vector2(51.84, 19.32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u3850"]
+size = Vector2(54.72, 24.36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5mbe4"]
+size = Vector2(31.68, 17.22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_svsip"]
+size = Vector2(92.16, 47.46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35hyr"]
+size = Vector2(74.88, 43.68)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhtf3"]
+size = Vector2(59.76, 36.96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2ag3c"]
+size = Vector2(82.8, 53.76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_42d07"]
+size = Vector2(86.4, 39.9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4h81o"]
+size = Vector2(60.48, 30.24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kf7fo"]
+size = Vector2(54.72, 28.98)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4mg7n"]
+size = Vector2(63.36, 28.14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ibxs3"]
+size = Vector2(77.76, 34.44)
+
+[node name="PixelAssetPalette" type="Node2D" unique_id=732944653]
+
+[node name="Header_CityPort" type="Label" parent="." unique_id=595355685]
+offset_left = 24.0
+offset_top = 28.0
+offset_right = 24.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.96, 0.9, 0.62, 1)
+text = "1. CITY, SEAPORT & AIRPORT (Thanh Pho, Cang & San Bay)"
+
+[node name="CityPort" type="Node2D" parent="." unique_id=1945377501]
+
+[node name="SkyscraperOvergrown" type="StaticBody2D" parent="CityPort" unique_id=664614296]
+position = Vector2(90, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/SkyscraperOvergrown" unique_id=1928925465]
+texture = ExtResource("1_w6q2q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/SkyscraperOvergrown" unique_id=1437755081]
+position = Vector2(0, 26.4)
+shape = SubResource("RectangleShape2D_iktpy")
+
+[node name="ApartmentRuined" type="StaticBody2D" parent="CityPort" unique_id=627331567]
+position = Vector2(260, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/ApartmentRuined" unique_id=1276734670]
+texture = ExtResource("2_jx2ub")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/ApartmentRuined" unique_id=603056891]
+position = Vector2(0, 22.88)
+shape = SubResource("RectangleShape2D_iu4h3")
+
+[node name="SuburbanHouseRed" type="StaticBody2D" parent="CityPort" unique_id=489370854]
+position = Vector2(430, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/SuburbanHouseRed" unique_id=1864942829]
+texture = ExtResource("3_2obs0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/SuburbanHouseRed" unique_id=2005634093]
+position = Vector2(0, 15.62)
+shape = SubResource("RectangleShape2D_vi41c")
+
+[node name="SuburbanHouseBlue" type="StaticBody2D" parent="CityPort" unique_id=1807763217]
+position = Vector2(600, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/SuburbanHouseBlue" unique_id=44302841]
+texture = ExtResource("4_r6qrw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/SuburbanHouseBlue" unique_id=968211203]
+position = Vector2(0, 17.38)
+shape = SubResource("RectangleShape2D_a28q1")
+
+[node name="CityStadium" type="StaticBody2D" parent="CityPort" unique_id=916676468]
+position = Vector2(770, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/CityStadium" unique_id=1158170664]
+texture = ExtResource("5_n5oec")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/CityStadium" unique_id=1788564994]
+position = Vector2(0, 23.54)
+shape = SubResource("RectangleShape2D_x30ab")
+
+[node name="PortGantryCrane" type="StaticBody2D" parent="CityPort" unique_id=864147142]
+position = Vector2(940, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/PortGantryCrane" unique_id=1470636562]
+texture = ExtResource("6_mwr3p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/PortGantryCrane" unique_id=1090680267]
+position = Vector2(0, 21.56)
+shape = SubResource("RectangleShape2D_4nhg0")
+
+[node name="CargoShip" type="StaticBody2D" parent="CityPort" unique_id=1112188807]
+position = Vector2(1110, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/CargoShip" unique_id=134592592]
+texture = ExtResource("7_mibi4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/CargoShip" unique_id=553647954]
+position = Vector2(0, 21.34)
+shape = SubResource("RectangleShape2D_b8tpn")
+
+[node name="PassengerAirplane" type="StaticBody2D" parent="CityPort" unique_id=1564720832]
+position = Vector2(1280, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/PassengerAirplane" unique_id=998029497]
+texture = ExtResource("8_xt67h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/PassengerAirplane" unique_id=1331663841]
+position = Vector2(0, 18.92)
+shape = SubResource("RectangleShape2D_784uo")
+
+[node name="CoastalLighthouse" type="StaticBody2D" parent="CityPort" unique_id=2059713340]
+position = Vector2(1450, 116)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="CityPort/CoastalLighthouse" unique_id=1512994663]
+texture = ExtResource("9_bfk10")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CityPort/CoastalLighthouse" unique_id=8870766]
+position = Vector2(0, 21.12)
+shape = SubResource("RectangleShape2D_x03oe")
+
+[node name="Tag_skyscraper_overgrown" type="Label" parent="." unique_id=1132013113]
+offset_left = 22.0
+offset_top = 178.0
+offset_right = 158.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "skyscraper_overgrown"
+horizontal_alignment = 1
+
+[node name="Tag_apartment_ruined" type="Label" parent="." unique_id=26583582]
+offset_left = 192.0
+offset_top = 178.0
+offset_right = 328.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "apartment_ruined"
+horizontal_alignment = 1
+
+[node name="Tag_suburban_house_red" type="Label" parent="." unique_id=1025091934]
+offset_left = 362.0
+offset_top = 178.0
+offset_right = 498.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "suburban_house_red"
+horizontal_alignment = 1
+
+[node name="Tag_suburban_house_blue" type="Label" parent="." unique_id=343630406]
+offset_left = 532.0
+offset_top = 178.0
+offset_right = 668.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "suburban_house_blue"
+horizontal_alignment = 1
+
+[node name="Tag_city_stadium" type="Label" parent="." unique_id=1239904392]
+offset_left = 702.0
+offset_top = 178.0
+offset_right = 838.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "city_stadium"
+horizontal_alignment = 1
+
+[node name="Tag_port_gantry_crane" type="Label" parent="." unique_id=86625736]
+offset_left = 872.0
+offset_top = 178.0
+offset_right = 1008.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "port_gantry_crane"
+horizontal_alignment = 1
+
+[node name="Tag_cargo_ship" type="Label" parent="." unique_id=1399153709]
+offset_left = 1042.0
+offset_top = 178.0
+offset_right = 1178.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "cargo_ship"
+horizontal_alignment = 1
+
+[node name="Tag_passenger_airplane" type="Label" parent="." unique_id=3969540]
+offset_left = 1212.0
+offset_top = 178.0
+offset_right = 1348.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "passenger_airplane"
+horizontal_alignment = 1
+
+[node name="Tag_coastal_lighthouse" type="Label" parent="." unique_id=1145457854]
+offset_left = 1382.0
+offset_top = 178.0
+offset_right = 1518.0
+offset_bottom = 201.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "coastal_lighthouse"
+horizontal_alignment = 1
+
+[node name="Header_IndustrialVolcano" type="Label" parent="." unique_id=926232836]
+offset_left = 24.0
+offset_top = 218.0
+offset_right = 24.0
+offset_bottom = 218.0
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.96, 0.9, 0.62, 1)
+text = "2. NUCLEAR INDUSTRIAL & VOLCANO (Cong Nghiep & Nui Lua)"
+
+[node name="IndustrialVolcano" type="Node2D" parent="." unique_id=1975814517]
+
+[node name="NuclearCoolingTower" type="StaticBody2D" parent="IndustrialVolcano" unique_id=17505624]
+position = Vector2(90, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/NuclearCoolingTower" unique_id=420684595]
+texture = ExtResource("10_ee58f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/NuclearCoolingTower" unique_id=1461867580]
+position = Vector2(0, 24.64)
+shape = SubResource("RectangleShape2D_lh7ix")
+
+[node name="IndustrialFactory" type="StaticBody2D" parent="IndustrialVolcano" unique_id=1272491524]
+position = Vector2(260, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/IndustrialFactory" unique_id=1390916750]
+texture = ExtResource("11_kn5cu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/IndustrialFactory" unique_id=87489727]
+position = Vector2(0, 25.08)
+shape = SubResource("RectangleShape2D_1fyn0")
+
+[node name="FuelSiloTanks" type="StaticBody2D" parent="IndustrialVolcano" unique_id=1101069995]
+position = Vector2(430, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/FuelSiloTanks" unique_id=699502467]
+texture = ExtResource("12_fk7kn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/FuelSiloTanks" unique_id=1497158876]
+position = Vector2(0, 21.12)
+shape = SubResource("RectangleShape2D_h0684")
+
+[node name="PowerPylon" type="StaticBody2D" parent="IndustrialVolcano" unique_id=2054913347]
+position = Vector2(600, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/PowerPylon" unique_id=1852154685]
+texture = ExtResource("13_1sh5a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/PowerPylon" unique_id=1655584275]
+position = Vector2(0, 21.12)
+shape = SubResource("RectangleShape2D_m5fjk")
+
+[node name="RadioTower" type="StaticBody2D" parent="IndustrialVolcano" unique_id=1253497178]
+position = Vector2(770, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/RadioTower" unique_id=1405529697]
+texture = ExtResource("14_2u81k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/RadioTower" unique_id=1102649237]
+position = Vector2(0, 21.12)
+shape = SubResource("RectangleShape2D_ud0ll")
+
+[node name="VolcanoActive" type="StaticBody2D" parent="IndustrialVolcano" unique_id=1523202411]
+position = Vector2(940, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/VolcanoActive" unique_id=673242973]
+texture = ExtResource("15_x17kh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/VolcanoActive" unique_id=1631771938]
+position = Vector2(0, 19.8)
+shape = SubResource("RectangleShape2D_ejkv0")
+
+[node name="MilitaryWatchtower" type="StaticBody2D" parent="IndustrialVolcano" unique_id=474249778]
+position = Vector2(1110, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/MilitaryWatchtower" unique_id=1840946393]
+texture = ExtResource("16_541dw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/MilitaryWatchtower" unique_id=2108652]
+position = Vector2(0, 19.36)
+shape = SubResource("RectangleShape2D_2h55k")
+
+[node name="MilitaryTent" type="StaticBody2D" parent="IndustrialVolcano" unique_id=469617670]
+position = Vector2(1280, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/MilitaryTent" unique_id=2011895028]
+texture = ExtResource("17_8vfpb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/MilitaryTent" unique_id=330383663]
+position = Vector2(0, 11.44)
+shape = SubResource("RectangleShape2D_5puus")
+
+[node name="CharredDeadTree" type="StaticBody2D" parent="IndustrialVolcano" unique_id=1358348691]
+position = Vector2(1450, 306)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="IndustrialVolcano/CharredDeadTree" unique_id=121781725]
+texture = ExtResource("18_ihnvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IndustrialVolcano/CharredDeadTree" unique_id=87463830]
+position = Vector2(0, 14.08)
+shape = SubResource("RectangleShape2D_s8tjl")
+
+[node name="Tag_nuclear_cooling_tower" type="Label" parent="." unique_id=490515378]
+offset_left = 22.0
+offset_top = 368.0
+offset_right = 158.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "nuclear_cooling_tower"
+horizontal_alignment = 1
+
+[node name="Tag_industrial_factory" type="Label" parent="." unique_id=1081912225]
+offset_left = 192.0
+offset_top = 368.0
+offset_right = 328.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "industrial_factory"
+horizontal_alignment = 1
+
+[node name="Tag_fuel_silo_tanks" type="Label" parent="." unique_id=654273551]
+offset_left = 362.0
+offset_top = 368.0
+offset_right = 498.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "fuel_silo_tanks"
+horizontal_alignment = 1
+
+[node name="Tag_power_pylon" type="Label" parent="." unique_id=84899140]
+offset_left = 532.0
+offset_top = 368.0
+offset_right = 668.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "power_pylon"
+horizontal_alignment = 1
+
+[node name="Tag_radio_tower" type="Label" parent="." unique_id=872301286]
+offset_left = 702.0
+offset_top = 368.0
+offset_right = 838.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "radio_tower"
+horizontal_alignment = 1
+
+[node name="Tag_volcano_active" type="Label" parent="." unique_id=403757109]
+offset_left = 872.0
+offset_top = 368.0
+offset_right = 1008.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "volcano_active"
+horizontal_alignment = 1
+
+[node name="Tag_military_watchtower" type="Label" parent="." unique_id=2045278705]
+offset_left = 1042.0
+offset_top = 368.0
+offset_right = 1178.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "military_watchtower"
+horizontal_alignment = 1
+
+[node name="Tag_military_tent" type="Label" parent="." unique_id=1163837792]
+offset_left = 1212.0
+offset_top = 368.0
+offset_right = 1348.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "military_tent"
+horizontal_alignment = 1
+
+[node name="Tag_charred_dead_tree" type="Label" parent="." unique_id=852231322]
+offset_left = 1382.0
+offset_top = 368.0
+offset_right = 1518.0
+offset_bottom = 391.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "charred_dead_tree"
+horizontal_alignment = 1
+
+[node name="Header_ArcticFrontier" type="Label" parent="." unique_id=1467127097]
+offset_left = 24.0
+offset_top = 408.0
+offset_right = 24.0
+offset_bottom = 408.0
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.96, 0.9, 0.62, 1)
+text = "3. ARCTIC SNOW FRONTIER (Vung Tuyet Bac Cuc)"
+
+[node name="ArcticFrontier" type="Node2D" parent="." unique_id=1423537053]
+
+[node name="ArcticHangar" type="StaticBody2D" parent="ArcticFrontier" unique_id=2065630232]
+position = Vector2(90, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/ArcticHangar" unique_id=1245506981]
+texture = ExtResource("19_qs6u5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/ArcticHangar" unique_id=984587536]
+position = Vector2(0, 18.04)
+shape = SubResource("RectangleShape2D_2dja6")
+
+[node name="ArcticRadarDome" type="StaticBody2D" parent="ArcticFrontier" unique_id=1274239219]
+position = Vector2(260, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/ArcticRadarDome" unique_id=1870064229]
+texture = ExtResource("20_80xr7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/ArcticRadarDome" unique_id=1013384148]
+position = Vector2(0, 19.36)
+shape = SubResource("RectangleShape2D_0guyj")
+
+[node name="ArcticOilRig" type="StaticBody2D" parent="ArcticFrontier" unique_id=231300310]
+position = Vector2(430, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/ArcticOilRig" unique_id=460871419]
+texture = ExtResource("21_576n1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/ArcticOilRig" unique_id=125548015]
+position = Vector2(0, 28.16)
+shape = SubResource("RectangleShape2D_bnl4e")
+
+[node name="SnowLogCabin" type="StaticBody2D" parent="ArcticFrontier" unique_id=1343390042]
+position = Vector2(600, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/SnowLogCabin" unique_id=238683697]
+texture = ExtResource("22_d8xbf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/SnowLogCabin" unique_id=1942248417]
+position = Vector2(0, 16.94)
+shape = SubResource("RectangleShape2D_01i7v")
+
+[node name="SnowPineTree" type="StaticBody2D" parent="ArcticFrontier" unique_id=1461604340]
+position = Vector2(770, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/SnowPineTree" unique_id=1291340566]
+texture = ExtResource("23_2yfyl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/SnowPineTree" unique_id=2093519776]
+position = Vector2(0, 16.72)
+shape = SubResource("RectangleShape2D_y1v28")
+
+[node name="SnowMountainPeak" type="StaticBody2D" parent="ArcticFrontier" unique_id=541227030]
+position = Vector2(940, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/SnowMountainPeak" unique_id=298525576]
+texture = ExtResource("24_3d47p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/SnowMountainPeak" unique_id=1684445643]
+position = Vector2(0, 18.04)
+shape = SubResource("RectangleShape2D_bx67y")
+
+[node name="SeaIceFloe" type="StaticBody2D" parent="ArcticFrontier" unique_id=955344602]
+position = Vector2(1110, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/SeaIceFloe" unique_id=1376408378]
+texture = ExtResource("25_58mrn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/SeaIceFloe" unique_id=762585707]
+position = Vector2(0, 10.12)
+shape = SubResource("RectangleShape2D_3gnqu")
+
+[node name="ArcticHumvee" type="StaticBody2D" parent="ArcticFrontier" unique_id=605667870]
+position = Vector2(1280, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/ArcticHumvee" unique_id=767285883]
+texture = ExtResource("26_rhwlv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/ArcticHumvee" unique_id=520776199]
+position = Vector2(0, 12.76)
+shape = SubResource("RectangleShape2D_u3850")
+
+[node name="SurvivorCampfire" type="StaticBody2D" parent="ArcticFrontier" unique_id=33414759]
+position = Vector2(1450, 496)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="ArcticFrontier/SurvivorCampfire" unique_id=78994861]
+texture = ExtResource("27_fxcs7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ArcticFrontier/SurvivorCampfire" unique_id=347990862]
+position = Vector2(0, 9.02)
+shape = SubResource("RectangleShape2D_5mbe4")
+
+[node name="Tag_arctic_hangar" type="Label" parent="." unique_id=1902434694]
+offset_left = 22.0
+offset_top = 558.0
+offset_right = 158.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "arctic_hangar"
+horizontal_alignment = 1
+
+[node name="Tag_arctic_radar_dome" type="Label" parent="." unique_id=1040095950]
+offset_left = 192.0
+offset_top = 558.0
+offset_right = 328.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "arctic_radar_dome"
+horizontal_alignment = 1
+
+[node name="Tag_arctic_oil_rig" type="Label" parent="." unique_id=392467495]
+offset_left = 362.0
+offset_top = 558.0
+offset_right = 498.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "arctic_oil_rig"
+horizontal_alignment = 1
+
+[node name="Tag_snow_log_cabin" type="Label" parent="." unique_id=250551248]
+offset_left = 532.0
+offset_top = 558.0
+offset_right = 668.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "snow_log_cabin"
+horizontal_alignment = 1
+
+[node name="Tag_snow_pine_tree" type="Label" parent="." unique_id=905663551]
+offset_left = 702.0
+offset_top = 558.0
+offset_right = 838.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "snow_pine_tree"
+horizontal_alignment = 1
+
+[node name="Tag_snow_mountain_peak" type="Label" parent="." unique_id=1762892474]
+offset_left = 872.0
+offset_top = 558.0
+offset_right = 1008.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "snow_mountain_peak"
+horizontal_alignment = 1
+
+[node name="Tag_sea_ice_floe" type="Label" parent="." unique_id=604069503]
+offset_left = 1042.0
+offset_top = 558.0
+offset_right = 1178.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "sea_ice_floe"
+horizontal_alignment = 1
+
+[node name="Tag_arctic_humvee" type="Label" parent="." unique_id=45159523]
+offset_left = 1212.0
+offset_top = 558.0
+offset_right = 1348.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "arctic_humvee"
+horizontal_alignment = 1
+
+[node name="Tag_survivor_campfire" type="Label" parent="." unique_id=525725482]
+offset_left = 1382.0
+offset_top = 558.0
+offset_right = 1518.0
+offset_bottom = 581.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "survivor_campfire"
+horizontal_alignment = 1
+
+[node name="Header_DesertPrison" type="Label" parent="." unique_id=403702462]
+offset_left = 24.0
+offset_top = 598.0
+offset_right = 24.0
+offset_bottom = 598.0
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.96, 0.9, 0.62, 1)
+text = "4. DESERT WASTELAND & PRISON FORT (Sa Mac & Nha Tu Quan Su)"
+
+[node name="DesertPrison" type="Node2D" parent="." unique_id=661752598]
+
+[node name="DesertPrisonHq" type="StaticBody2D" parent="DesertPrison" unique_id=99862896]
+position = Vector2(90, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/DesertPrisonHq" unique_id=401581024]
+texture = ExtResource("28_dcr2w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/DesertPrisonHq" unique_id=700663867]
+position = Vector2(0, 24.86)
+shape = SubResource("RectangleShape2D_svsip")
+
+[node name="FortressWatchtower" type="StaticBody2D" parent="DesertPrison" unique_id=762300285]
+position = Vector2(260, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/FortressWatchtower" unique_id=534626128]
+texture = ExtResource("29_kcist")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/FortressWatchtower" unique_id=939939871]
+position = Vector2(0, 22.88)
+shape = SubResource("RectangleShape2D_35hyr")
+
+[node name="OilPumpjack" type="StaticBody2D" parent="DesertPrison" unique_id=1147849749]
+position = Vector2(430, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/OilPumpjack" unique_id=1537202028]
+texture = ExtResource("30_vi03c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/OilPumpjack" unique_id=770344077]
+position = Vector2(0, 19.36)
+shape = SubResource("RectangleShape2D_bhtf3")
+
+[node name="DesertOilRefinery" type="StaticBody2D" parent="DesertPrison" unique_id=1392508091]
+position = Vector2(600, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/DesertOilRefinery" unique_id=1785589828]
+texture = ExtResource("31_buqmx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/DesertOilRefinery" unique_id=816813510]
+position = Vector2(0, 28.16)
+shape = SubResource("RectangleShape2D_2ag3c")
+
+[node name="CrashedAirplaneWreck" type="StaticBody2D" parent="DesertPrison" unique_id=801652171]
+position = Vector2(770, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/CrashedAirplaneWreck" unique_id=2141909095]
+texture = ExtResource("32_c7w1d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/CrashedAirplaneWreck" unique_id=79969446]
+position = Vector2(0, 20.9)
+shape = SubResource("RectangleShape2D_42d07")
+
+[node name="SolarPanelArray" type="StaticBody2D" parent="DesertPrison" unique_id=1241905691]
+position = Vector2(940, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/SolarPanelArray" unique_id=331703823]
+texture = ExtResource("33_wco7v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/SolarPanelArray" unique_id=133284338]
+position = Vector2(0, 15.84)
+shape = SubResource("RectangleShape2D_4h81o")
+
+[node name="OasisPalmCluster" type="StaticBody2D" parent="DesertPrison" unique_id=1778061581]
+position = Vector2(1110, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/OasisPalmCluster" unique_id=1901312849]
+texture = ExtResource("34_ol5w7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/OasisPalmCluster" unique_id=1572509145]
+position = Vector2(0, 15.18)
+shape = SubResource("RectangleShape2D_kf7fo")
+
+[node name="DesertSandstoneRuins" type="StaticBody2D" parent="DesertPrison" unique_id=375970917]
+position = Vector2(1280, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/DesertSandstoneRuins" unique_id=478874247]
+texture = ExtResource("35_aq0ws")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/DesertSandstoneRuins" unique_id=409789992]
+position = Vector2(0, 14.74)
+shape = SubResource("RectangleShape2D_4mg7n")
+
+[node name="FreightLocomotive" type="StaticBody2D" parent="DesertPrison" unique_id=358985294]
+position = Vector2(1450, 686)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="DesertPrison/FreightLocomotive" unique_id=909146425]
+texture = ExtResource("36_i6e7m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DesertPrison/FreightLocomotive" unique_id=1234233357]
+position = Vector2(0, 18.04)
+shape = SubResource("RectangleShape2D_ibxs3")
+
+[node name="Tag_desert_prison_hq" type="Label" parent="." unique_id=184591159]
+offset_left = 22.0
+offset_top = 748.0
+offset_right = 158.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "desert_prison_hq"
+horizontal_alignment = 1
+
+[node name="Tag_fortress_watchtower" type="Label" parent="." unique_id=1718201829]
+offset_left = 192.0
+offset_top = 748.0
+offset_right = 328.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "fortress_watchtower"
+horizontal_alignment = 1
+
+[node name="Tag_oil_pumpjack" type="Label" parent="." unique_id=102798877]
+offset_left = 362.0
+offset_top = 748.0
+offset_right = 498.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "oil_pumpjack"
+horizontal_alignment = 1
+
+[node name="Tag_desert_oil_refinery" type="Label" parent="." unique_id=921030982]
+offset_left = 532.0
+offset_top = 748.0
+offset_right = 668.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "desert_oil_refinery"
+horizontal_alignment = 1
+
+[node name="Tag_crashed_airplane_wreck" type="Label" parent="." unique_id=477602863]
+offset_left = 702.0
+offset_top = 748.0
+offset_right = 838.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "crashed_airplane_wreck"
+horizontal_alignment = 1
+
+[node name="Tag_solar_panel_array" type="Label" parent="." unique_id=1331953630]
+offset_left = 872.0
+offset_top = 748.0
+offset_right = 1008.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "solar_panel_array"
+horizontal_alignment = 1
+
+[node name="Tag_oasis_palm_cluster" type="Label" parent="." unique_id=774571250]
+offset_left = 1042.0
+offset_top = 748.0
+offset_right = 1178.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "oasis_palm_cluster"
+horizontal_alignment = 1
+
+[node name="Tag_desert_sandstone_ruins" type="Label" parent="." unique_id=1154233076]
+offset_left = 1212.0
+offset_top = 748.0
+offset_right = 1348.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "desert_sandstone_ruins"
+horizontal_alignment = 1
+
+[node name="Tag_freight_locomotive" type="Label" parent="." unique_id=631741720]
+offset_left = 1382.0
+offset_top = 748.0
+offset_right = 1518.0
+offset_bottom = 771.0
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.82, 0.86, 0.9, 1)
+text = "freight_locomotive"
+horizontal_alignment = 1

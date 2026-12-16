@@ -1,0 +1,51 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/terrain_tileset.tres" id="1_terrain"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/ground_detail_tileset.tres" id="2_detail"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/walls_fences_tileset.tres" id="3_walls"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/trees_tileset.tres" id="4_trees"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/bushes_rocks_tileset.tres" id="5_bushes"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/street_props_tileset.tres" id="6_props"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/vehicles_tileset.tres" id="7_vehicles"]
+[ext_resource type="TileSet" path="res://assets/art/tiles/palettes/landmarks_tileset.tres" id="8_landmarks"]
+
+[node name="ZombieWorldMap" type="Node2D"]
+y_sort_enabled = true
+
+[node name="1_TerrainLayer" type="TileMapLayer" parent="."]
+z_index = -10
+tile_set = ExtResource("1_terrain")
+
+[node name="2_RoadsAndGroundDetailLayer" type="TileMapLayer" parent="."]
+z_index = -5
+collision_enabled = false
+tile_set = ExtResource("2_detail")
+
+[node name="3_WallsAndFencesLayer" type="TileMapLayer" parent="."]
+z_index = -1
+tile_set = ExtResource("3_walls")
+
+[node name="4_TreesLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = ExtResource("4_trees")
+
+[node name="5_BushesAndRocksLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = ExtResource("5_bushes")
+
+[node name="6_StreetPropsLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = ExtResource("6_props")
+
+[node name="7_VehiclesLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = ExtResource("7_vehicles")
+
+[node name="8_LandmarksLayer" type="TileMapLayer" parent="."]
+y_sort_enabled = true
+tile_set = ExtResource("8_landmarks")
+
+[node name="CustomProps" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="PlayerSpawn" type="Marker2D" parent="."]

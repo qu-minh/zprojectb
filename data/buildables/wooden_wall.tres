@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BuildableData" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://src/core/resources/buildable_data.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/art/ui/Inventory/Objects/Icon_Wooden-wall.png" id="2_icon"]
+
+[resource]
+script = ExtResource("1_script")
+id = &"wooden_wall"
+display_name = "Wooden Wall"
+description = "Basic defensive wooden barricade to fortify a shelter."
+category = 5
+icon = ExtResource("2_icon")
+max_stack = 16
+weight = 2.5
+max_health = 180.0
+blocks_movement = true
+blocks_sight = true
