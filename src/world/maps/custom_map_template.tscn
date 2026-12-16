@@ -4,6 +4,7 @@
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/ground_detail_tileset.tres" id="2_detail"]
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/walls_fences_tileset.tres" id="3_walls"]
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/trees_tileset.tres" id="4_trees"]
+[ext_resource type="Script" path="res://src/world/tools/random_tree_scatter.gd" id="9_tree_scatter"]
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/bushes_rocks_tileset.tres" id="5_bushes"]
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/street_props_tileset.tres" id="6_props"]
 [ext_resource type="TileSet" path="res://assets/art/tiles/palettes/vehicles_tileset.tres" id="7_vehicles"]
@@ -28,6 +29,7 @@ tile_set = ExtResource("3_walls")
 [node name="4_TreesLayer" type="TileMapLayer" parent="."]
 y_sort_enabled = true
 tile_set = ExtResource("4_trees")
+script = ExtResource("9_tree_scatter")
 
 [node name="5_BushesAndRocksLayer" type="TileMapLayer" parent="."]
 y_sort_enabled = true
